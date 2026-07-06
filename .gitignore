@@ -1,0 +1,38 @@
+# Ignore all by default
+*
+
+# Allow directory traversal
+!*/
+
+# Allow directories and their contents
+!src/**
+!test/**
+!experiments/**
+!dataset/**
+!results/**
+
+# Ignore python cache, logs, txt, and csv files in results or code folders
+**/__pycache__/
+**/*.pyc
+**/*.log
+**/*.txt
+**/*.csv
+results/*.txt
+results/*.csv
+
+# Ignore paper drafts, latex source, and PDFs
+bài toán nghiên cứu/
+TAIM-THANHHOA/
+phân tích thiết kế thuật toán/
+k-sub/
+.vscode/
+
+# Allow specific root files
+!README.md
+!main.py
+!dataset/soc-Epinions1.txt.gz
+!dataset/soc-Slashdot0902.txt.gz
+!dataset/soc-sign-Slashdot090221.txt.gz
+!results/*.png
+!results/*.PNG
+!.gitignore
